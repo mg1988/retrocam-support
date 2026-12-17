@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0a08">
+  <title>Retro Cam — 复古胶片与拍立得暗房相机</title>
+  <meta name="description" content="7 款照片级复古实体相机、真实化学显影拍立得、3D 翻门胶片暗盒与 100% 本地隐私处理。一次买断，重拾按下快门的仪式感。">
+  <meta name="keywords" content="Retro Cam, 复古相机, 胶片相机, 拍立得, CCD相机, 暗房, Instax, Canon IXUS, Fujifilm X100V, Leica M6, iOS 摄影 App">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Retro Cam">
+  <meta property="og:title" content="Retro Cam — 复古胶片与拍立得暗房相机">
+  <meta property="og:description" content="7 款照片级复古实体相机、真实化学显影拍立得与 3D 翻门胶片暗盒。100% 本地离线冲洗，零数据收集。">
+  <meta property="og:image" content="assets/images/polaroid_paywall_hero_1.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Retro Cam — Analog Film & Instant Polaroid Camera">
+  <meta name="twitter:description" content="7 photorealistic vintage cameras, real developing Polaroids & 3D film chamber. 100% on-device privacy.">
+  <meta name="twitter:image" content="assets/images/polaroid_paywall_hero_1.jpg">
+
+  <link rel="icon" type="image/png" href="assets/images/about_app_icon.png">
+  <link rel="apple-touch-icon" href="assets/images/about_app_icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Retro Cam",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "PhotographyApplication",
+    "description": "Photorealistic vintage film & instant Polaroid darkroom camera app with 7 iconic bodies, 3D film chamber, and 100% on-device privacy.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body data-page="home">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" data-keep-lang>
+        <img class="brand-icon" src="assets/images/about_app_icon.png" alt="Retro Cam App Icon" width="34" height="34">
+        <span class="brand-name">Retro Cam</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#cameras" data-i18n="nav.cameras">相机库</a>
+        <a href="#gallery" data-i18n="nav.gallery">显影画廊</a>
+        <a href="#craft" data-i18n="nav.craft">暗房工艺</a>
+        <a href="support.html" data-keep-lang data-i18n="nav.support">技术支持</a>
+        <a href="privacy.html" data-keep-lang data-i18n="nav.privacy">隐私政策</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn" id="langBtn" type="button" aria-expanded="false" aria-haspopup="listbox">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span id="currentLangLabel">简体中文</span>
+          </button>
+          <div class="lang-menu" role="listbox" aria-label="Language">
+            <button class="lang-option" type="button" data-lang="zh-CN"><span>简体中文</span><span>ZH</span></button>
+            <button class="lang-option" type="button" data-lang="zh-TW"><span>繁體中文</span><span>TW</span></button>
+            <button class="lang-option" type="button" data-lang="en"><span>English</span><span>EN</span></button>
+            <button class="lang-option" type="button" data-lang="ja"><span>日本語</span><span>JA</span></button>
+            <button class="lang-option" type="button" data-lang="ko"><span>한국어</span><span>KO</span></button>
+          </div>
+        </div>
+
+        <a class="btn-primary nav-cta-desktop" href="#pro" data-i18n="nav.download">App Store 下载</a>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Interactive 7-Camera Fan Stage -->
+    <section class="hero" id="cameras">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">iOS 复古胶片 · 7 款传奇机身</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero.title">在快门落下之前，<br>留住正在褪色的日落</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">将 7 台照片级复古相机装进口袋。旋转镜头环变焦、打开 3D 胶片暗盒换卷、看着拍立得在指尖缓缓显影——所有冲洗 100% 在本地完成。</p>
+          <div class="hero-cta">
+            <a class="btn-primary btn-lg" href="#pro">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.16-.54 2.83-1.34z"/>
+              </svg>
+              <span data-i18n="hero.cta.download">在 App Store 获取</span>
+            </a>
+            <a class="btn-secondary btn-lg" href="#gallery" data-i18n="hero.cta.explore">探索 7 款机身</a>
+          </div>
+          <p class="hero-meta" data-i18n="hero.meta">支持 iOS 17+ · 免费起步 · 一次买断无订阅陷阱 · 零数据收集</p>
+        </div>
+
+        <!-- Interactive 3-Camera Fan Carousel -->
+        <div class="fan-showcase">
+          <div class="fan-stage" id="fanStage" aria-label="Interactive Vintage Camera Selector">
+            <div class="fan-lock-ring" id="fanLockRing" aria-hidden="true"></div>
+          </div>
+
+          <div class="fan-info-bar">
+            <div class="fan-camera-title-row">
+              <span class="fan-camera-name" id="fanCameraName">奶油拍立得 · Instax Mini</span>
+              <span class="fan-badge free" id="fanCameraBadge">FREE</span>
+            </div>
+            <p class="fan-camera-spec" id="fanCameraSpec">即时显影相纸 · 擦雾显影仪式 · 冰蓝旋转变焦环</p>
+
+            <div class="fan-controls">
+              <button class="fan-arrow" id="fanPrev" type="button" aria-label="Previous camera">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <div class="fan-dots" id="fanDots"></div>
+              <button class="fan-arrow" id="fanNext" type="button" aria-label="Next camera">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+            <span class="hero-meta" data-i18n="hero.fan.hint">左右滑动或点击两侧相机切换机身</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clothesline Polaroid Developing Gallery -->
+    <section class="clothesline-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="gallery.kicker">INSTANT DARKROOM</span>
+          <h2 class="section-title" data-i18n="gallery.title">晾在麻绳上的显影记忆</h2>
+          <p class="section-desc" data-i18n="gallery.desc">按下快门后，相纸从顶部吐片槽缓缓滑出。轻点下方任意一张未显影相纸，体验化学显影从雾面到明晰的瞬间。</p>
+        </div>
+
+        <div class="clothesline-stage reveal">
+          <div class="rope-bar" aria-hidden="true">
+            <img src="assets/images/clothesline_rope.png" alt="">
+          </div>
+
+          <div class="polaroid-grid">
+            <article class="polaroid-card">
+              <img class="clothespin" src="assets/images/clothespin_left.png" alt="" aria-hidden="true">
+              <div class="polaroid-photo-wrap">
+                <img src="assets/images/sample_cafe.jpg" alt="Afternoon Café Polaroid sample" loading="lazy">
+                <div class="polaroid-mist-hint" data-i18n="gallery.mist">轻点显影</div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="polaroid-caption-text" data-i18n="gallery.cap1">午后咖啡桌</span>
+                <span class="polaroid-caption-tag">INSTAX · 01</span>
+              </div>
+            </article>
+
+            <article class="polaroid-card undeveloped">
+              <img class="clothespin" src="assets/images/clothespin_center.png" alt="" aria-hidden="true">
+              <div class="polaroid-photo-wrap">
+                <img src="assets/images/sample_cat.jpg" alt="Sunlit Cat Nap Polaroid sample" loading="lazy">
+                <div class="polaroid-mist-hint" data-i18n="gallery.mist">轻点显影</div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="polaroid-caption-text" data-i18n="gallery.cap2">窗台打盹的猫</span>
+                <span class="polaroid-caption-tag">IXUS · 02</span>
+              </div>
+            </article>
+
+            <article class="polaroid-card undeveloped">
+              <img class="clothespin" src="assets/images/clothespin_center.png" alt="" aria-hidden="true">
+              <div class="polaroid-photo-wrap">
+                <img src="assets/images/sample_street.jpg" alt="Golden Hour Street Polaroid sample" loading="lazy">
+                <div class="polaroid-mist-hint" data-i18n="gallery.mist">轻点显影</div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="polaroid-caption-text" data-i18n="gallery.cap3">金色落日街角</span>
+                <span class="polaroid-caption-tag">X100V · 03</span>
+              </div>
+            </article>
+
+            <article class="polaroid-card">
+              <img class="clothespin" src="assets/images/clothespin_right.png" alt="" aria-hidden="true">
+              <div class="polaroid-photo-wrap">
+                <img src="assets/images/sample_portrait.jpg" alt="Soft Studio Light Polaroid sample" loading="lazy">
+                <div class="polaroid-mist-hint" data-i18n="gallery.mist">轻点显影</div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="polaroid-caption-text" data-i18n="gallery.cap4">暗房柔光人像</span>
+                <span class="polaroid-caption-tag">LEICA · 04</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="develop-all-wrap">
+            <button class="btn-secondary" id="developAllBtn" type="button" data-i18n="gallery.developAll">一键全部显影</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Darkroom Craft -->
+    <section class="section" id="craft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="craft.kicker">TACTILE CRAFTSMANSHIP</span>
+          <h2 class="section-title" data-i18n="craft.title">把暗房的物理触感，搬进每一帧画面</h2>
+          <p class="section-desc" data-i18n="craft.desc">不是冷冰冰的参数滑条，而是可旋转的金属镜头环、可翻开的 3D 胶片暗盒与真实光学特征。</p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card reveal">
+            <div class="craft-media">
+              <img src="assets/images/chamber_films_sheet.webp" alt="3D Film Chamber & Film Rolls" loading="lazy">
+            </div>
+            <div class="craft-body">
+              <span class="craft-tag" data-i18n="craft.c1.tag">3D FILM CHAMBER</span>
+              <h3 data-i18n="craft.c1.title">翻开 3D 胶片暗盒换卷</h3>
+              <p data-i18n="craft.c1.desc">左侧铰链 3D 翻门打开压铸铝胶片仓，自由更换 35mm 胶卷、拍立得相纸与复古插画边框。</p>
+            </div>
+          </article>
+
+          <article class="craft-card reveal reveal-delay-1">
+            <div class="craft-media">
+              <img src="assets/images/chamber_lenses_sheet.webp" alt="Swappable Optical Lenses" loading="lazy">
+            </div>
+            <div class="craft-body">
+              <span class="craft-tag" data-i18n="craft.c2.tag">OPTICAL LENSES</span>
+              <h3 data-i18n="craft.c2.title">可换镜头与光学物理特性</h3>
+              <p data-i18n="craft.c2.desc">内置黑柔滤镜、星芒衍射、移轴焦带、鱼眼与针孔暗角，实时在圆形取景窗内预览真实光学质感。</p>
+            </div>
+          </article>
+
+          <article class="craft-card reveal reveal-delay-2">
+            <div class="craft-media">
+              <img src="assets/images/chamber_presets_sheet.webp" alt="Double Exposure, Light Leaks & Presets" loading="lazy">
+            </div>
+            <div class="craft-body">
+              <span class="craft-tag" data-i18n="craft.c3.tag">CREATIVE LAB</span>
+              <h3 data-i18n="craft.c3.title">双重曝光、漏光与贴纸工坊</h3>
+              <p data-i18n="craft.c3.desc">支持梦幻双曝、棱镜彩虹、时间胶囊封存以及智能抠图贴纸，让每一张成片都像手工冲洗的孤品。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Bento -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="features.kicker">DESIGNED FOR PHOTOGRAPHERS</span>
+          <h2 class="section-title" data-i18n="features.title">克制、细腻、无打扰的拍摄体验</h2>
+          <p class="section-desc" data-i18n="features.desc">每个交互细节都以真实相机为蓝本打磨，打开即拍，零广告弹窗。</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+            </div>
+            <h3 data-i18n="features.f1.title">真实机械声学与触感</h3>
+            <p data-i18n="features.f1.desc">镜头旋转棘轮「咔咔」声、快门释放与胶片仓门阻尼震动，闭着眼也能感受到机械质感。</p>
+          </div>
+
+          <div class="bento-card reveal reveal-delay-1">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <h3 data-i18n="features.f2.title">桌面小组件与晾片墙</h3>
+            <p data-i18n="features.f2.desc">把刚冲洗好的拍立得直接钉在 iOS 主屏幕小组件与麻绳相册墙上，重温每天的微光时刻。</p>
+          </div>
+
+          <div class="bento-card reveal reveal-delay-2">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3 data-i18n="features.f3.title">导入本地照片二次冲洗</h3>
+            <p data-i18n="features.f3.desc">不只是实时拍摄，相册里的旧照片也能随时导入暗房，套用胶片色调、相纸画幅与日期钢印。</p>
+          </div>
+
+          <div class="bento-card reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 6v12M18 6v12M2 10h4M2 14h4M18 10h4M18 14h4"/></svg>
+            </div>
+            <h3 data-i18n="features.f4.title">36 格胶卷仪式模式</h3>
+            <p data-i18n="features.f4.desc">可选开启 36 张限额胶卷与时间胶囊模式，拍满一卷再统一冲洗，找回等待的惊喜感。</p>
+          </div>
+
+          <div class="bento-card reveal reveal-delay-1">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 data-i18n="features.f5.title">ProRAW 与纯净原图</h3>
+            <p data-i18n="features.f5.desc">面向进阶创作者提供 ProRAW 采集、峰值对焦辅助与可调滤镜强度，细节保留完整。</p>
+          </div>
+
+          <div class="bento-card reveal reveal-delay-2">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 data-i18n="features.f6.title">全离线本地冲洗引擎</h3>
+            <p data-i18n="features.f6.desc">基于 Metal 着色器实时渲染，不上传云端、无需注册账号，飞机模式也能畅快拍摄。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pro One-Time Buyout + Privacy Trust Strip -->
+    <section class="section" id="pro">
+      <div class="container">
+        <div class="pro-banner reveal">
+          <div>
+            <img class="pro-logo" src="assets/images/paywall_logo_retro_cam_pro.png" alt="Retro Cam Pro">
+            <h2 data-i18n="pro.title">一次买断，永久收藏整间暗房</h2>
+            <p data-i18n="pro.desc">免费版即可无限使用奶油拍立得与佳能 IXUS CCD。升级 Retro Cam Pro 仅需一次买断，告别按月续费焦虑。</p>
+            <ul class="pro-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="pro.p1">解锁全部 7 款传奇相机机身</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="pro.p2">全部 35mm 胶片与相纸边框</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="pro.p3">可换光学镜头与漏光预设</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="pro.p4">无限胶卷与未来新增机身</span>
+              </li>
+            </ul>
+            <a class="btn-primary btn-lg" href="support.html" data-keep-lang data-i18n="pro.cta">前往 App Store 了解</a>
+          </div>
+
+          <div class="pro-visual">
+            <img src="assets/images/polaroid_paywall_hero_1.jpg" alt="Retro Cam Pro Sample 1" loading="lazy">
+            <img src="assets/images/polaroid_paywall_hero_2.jpg" alt="Retro Cam Pro Sample 2" loading="lazy">
+          </div>
+        </div>
+
+        <div class="privacy-strip reveal">
+          <div class="privacy-strip-left">
+            <div class="privacy-badge-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="privacyStrip.title">你的照片，只属于你自己的设备</h3>
+              <p data-i18n="privacyStrip.desc">Retro Cam 遵循 Apple 隐私清单规范：零用户追踪、零第三方分析 SDK、零云端上传，所有图像处理 100% 本地完成。</p>
+            </div>
+          </div>
+          <a class="btn-secondary" href="privacy.html" data-keep-lang data-i18n="privacyStrip.link">阅读完整隐私政策</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="index.html" data-keep-lang>
+            <img class="brand-icon" src="assets/images/about_app_icon.png" alt="Retro Cam" width="32" height="32">
+            <span class="brand-name">Retro Cam</span>
+          </a>
+          <p class="hero-meta" style="margin: 8px 0 0;" data-i18n="footer.tagline">把经典胶片相机的机械温度装进口袋。</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="privacy.html" data-keep-lang data-i18n="nav.privacy">隐私政策</a>
+          <a href="support.html" data-keep-lang data-i18n="nav.support">技术支持</a>
+          <a href="mailto:genweimi@gmail.com">genweimi@gmail.com</a>
+          <a href="https://x.com/hellowmoji" target="_blank" rel="noopener noreferrer">X (@hellowmoji)</a>
+          <a href="https://www.facebook.com/share/g/1JdjRmHi4t/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </nav>
+      </div>
+
+      <div class="footer-copy">
+        <span data-i18n="footer.rights">© 2026 Retro Cam. 保留所有权利。</span>
+        <span>iOS 17+ · On-Device Analog Darkroom</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
